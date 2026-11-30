@@ -1,0 +1,5 @@
+﻿query_id,query_name,target_index,rows_returned,no_index_median_ms,no_index_mean_ms,no_index_p95_ms,indexed_median_ms,indexed_mean_ms,indexed_p95_ms,speedup_x,plan_without_index,plan_with_index,scale_factor,total_orders_in_db,total_ledger_in_db
+Q1,Orders by user & status (M1),idx_orders_user_status,60,1.1002,1.1193,1.32,0.0485,0.0495,0.0548,22.68,SCAN rental_orders,SEARCH rental_orders USING INDEX idx_orders_user_status (user_id=? AND status=?),5x,25000,52600
+Q3,Rental history by camera unit (M1),idx_order_items_asset,210,0.7081,0.7119,0.7498,0.1166,0.1192,0.1348,6.07,SCAN rental_order_items,SEARCH rental_order_items USING INDEX idx_order_items_asset (asset_unit_id=?),5x,25000,52600
+Q4,Order ledger trail sorted by time (M4),idx_ledger_order_created,4,1.8867,1.9476,2.2728,0.0072,0.0075,0.0092,262.04,SCAN ledger_entries | USE TEMP B-TREE FOR ORDER BY,SEARCH ledger_entries USING INDEX idx_ledger_order_created (order_id=?),5x,25000,52600
+Q5,Orders in date window (M4),idx_orders_dates,1215,2.0434,2.117,2.4877,1.3316,1.3633,1.6368,1.53,SCAN rental_orders,SEARCH rental_orders USING INDEX idx_orders_dates (start_at>? AND start_at<?),5x,25000,52600

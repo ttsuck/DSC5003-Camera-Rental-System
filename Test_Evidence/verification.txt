@@ -1,0 +1,80 @@
+28 November 2026 | Python 3.10.11 | SQLite 3.40.1
+Rebuilt with M2 CSVs and importer plus M3 schema. All 13 tables matched the original database row for row.
+{
+  "output": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\tmpr78it4c5\\M3\\data\\sample.db",
+  "tables": 13,
+  "views": 2,
+  "row_count_total": 41228,
+  "counts": {
+    "camera_models": 30,
+    "camera_units": 200,
+    "credit_accounts": 1000,
+    "credit_events": 4065,
+    "credit_rules": 5,
+    "damage_claims": 409,
+    "deposit_holds": 5000,
+    "inspection_records": 8699,
+    "ledger_entries": 10520,
+    "maintenance_records": 300,
+    "rental_order_items": 5000,
+    "rental_orders": 5000,
+    "users": 1000
+  },
+  "foreign_key_violations": 0,
+  "integrity_check": "ok",
+  "order": [
+    "camera_models",
+    "credit_rules",
+    "users",
+    "camera_units",
+    "credit_accounts",
+    "rental_orders",
+    "credit_events",
+    "damage_claims",
+    "deposit_holds",
+    "inspection_records",
+    "ledger_entries",
+    "maintenance_records",
+    "rental_order_items"
+  ]
+}
+
+python demo.py
+01  Available unit: CAM-00163 Z6 III
+02  Deposit: Standard base 2800.00 hold 1800.00
+03  Booking: CONFIRMED rent 340.00
+04  Second booking rejected: Camera unavailable for the requested period
+05  Pickup: ACTIVE
+06  Return: COMPLETED late days 1 late fee 59.50
+07  Settlement: captured 159.50 released 1640.50 new debt 0.00
+     DEPOSIT_HOLD 1800.00
+     LATE_FEE 59.50
+     DAMAGE_CAPTURE 100.00
+     DEPOSIT_RELEASE 1640.50
+
+python -m unittest discover -s tests -p business_tests.py -v
+test_booking_rolls_back_after_ledger_failure (business_tests.RentalTests) ... ok
+test_checkout_and_clean_return_once (business_tests.RentalTests) ... ok
+test_checkout_delayed_by_unreturned_loan (business_tests.RentalTests) ... ok
+test_concurrent_double_booking (business_tests.RentalTests) ... ok
+test_credit_boundaries_and_ambiguous_rule (business_tests.RentalTests) ... ok
+test_intervals_and_maintenance (business_tests.RentalTests) ... ok
+test_invalid_inputs (business_tests.RentalTests) ... ok
+test_late_damage_and_outstanding (business_tests.RentalTests) ... ok
+test_legacy_released_deposit_is_not_settled_twice (business_tests.RentalTests) ... ok
+test_multicamera_matches_view_and_snapshots (business_tests.RentalTests) ... ok
+test_overdue_report_matches_settlement (business_tests.RentalTests) ... ok
+test_partial_capture (business_tests.RentalTests) ... ok
+test_return_rolls_back_after_claim_and_inspection (business_tests.RentalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.870s
+
+OK
+
+M4 integration | Edge, Streamlit 1.65.0, Python 3.10.11
+On a fresh working copy, the browser showed CAM-00163 available. U00001 booked the unit for two days at 170.00 per day. After pickup, the unit came back one hour late with 100.00 in damage. The screen showed one late day, 59.50 in late fees, 159.50 captured and 1,640.50 released. Order search showed COMPLETED and four ledger entries. Direct SQLite queries confirmed these amounts and one overdue day.
+Two further browser runs verified a full 1,800.00 refund for an on-time clean return and 259.50 added debt for a one-hour delay with 2,000.00 in damage. In those runs the reserved camera disappeared from availability and a repeat return request was rejected. The management page opened its overdue report. Ten additional M4 automated tests passed. Existing performance figures are attributed to M4.
+Order Of0c81651d32449d18b194be99aab7ec7 | rent 340 | held 1800 | LATE_FEE 59.50 | DAMAGE_CAPTURE 100 | DEPOSIT_RELEASE 1640.50.
+On-time O925b9a7cf7fc448498dfa67e9c73c407; debt Oda104ffa8ff145e28725c5545914bfde. Each scenario used a test copy.
+python -m unittest discover -s tests -v (M4): 10 passed.

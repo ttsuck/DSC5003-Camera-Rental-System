@@ -1,0 +1,6 @@
+﻿rule_id,rule_name,min_score,max_score,exemption_rate,exemption_cap,order_count,avg_base_deposit,avg_held_amount,avg_exemption_amount,total_held_amount,total_captured_amount,capture_rate_pct
+CR001,Elite,800,850,0.9,4000,352,2934.38,416.45,2517.93,146590.0,17589.0,12.0
+CR002,Excellent,750,799,0.8,3000,738,2960.16,816.86,2143.31,602840.0,57887.82,9.6
+CR003,Good,700,749,0.6,2000,1311,3010.22,1462.67,1547.55,1917560.0,168695.09,8.8
+CR004,Standard,650,699,0.4,1000,1373,3075.75,2191.2,884.54,3008520.0,184520.0,6.13
+CR005,Restricted,300,649,0,0,1226,3057.34,3057.34,0.0,3748300.0,216850.3,5.79

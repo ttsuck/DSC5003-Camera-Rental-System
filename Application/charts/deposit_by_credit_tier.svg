@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440">
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<text x="36" y="38" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1E2D33">Average Base Deposit vs. Held Deposit by Credit Tier</text>
+<text x="36" y="59" font-family="Arial, Helvetica, sans-serif" font-size="12.5" fill="#5A686E">Credit-based deposit reduction across all 5,000 simulated deposit holds (SQL JOIN / GROUP BY)</text>
+<rect x="640" y="22" width="14" height="12" rx="2" fill="#A9BCC2"/>
+<text x="660" y="33" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474F">Avg Base Deposit</text>
+<rect x="640" y="42" width="14" height="12" rx="2" fill="#2A6270"/>
+<text x="660" y="53" font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#37474F">Avg Held Deposit</text>
+<line x1="85" y1="345.0" x2="855" y2="345.0" stroke="#E6ECEE" stroke-width="1"/>
+<text x="75" y="349.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6E7C82">0</text>
+<line x1="85" y1="280.0" x2="855" y2="280.0" stroke="#E6ECEE" stroke-width="1"/>
+<text x="75" y="284.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6E7C82">907</text>
+<line x1="85" y1="215.0" x2="855" y2="215.0" stroke="#E6ECEE" stroke-width="1"/>
+<text x="75" y="219.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6E7C82">1,815</text>
+<line x1="85" y1="150.0" x2="855" y2="150.0" stroke="#E6ECEE" stroke-width="1"/>
+<text x="75" y="154.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6E7C82">2,722</text>
+<line x1="85" y1="85.0" x2="855" y2="85.0" stroke="#E6ECEE" stroke-width="1"/>
+<text x="75" y="89.0" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#6E7C82">3,629</text>
+<rect x="119.0" y="134.8" width="40.0" height="210.2" rx="2" fill="#A9BCC2"/>
+<text x="139.0" y="128.8" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#5A686E">2,934</text>
+<rect x="165.0" y="315.2" width="40.0" height="29.8" rx="2" fill="#2A6270"/>
+<text x="185.0" y="309.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2A6270">416</text>
+<text x="162.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E2D33">Elite</text>
+<text x="162.0" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#6E7C82">Score 800-850 (n=352)</text>
+<text x="162.0" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2A6270">Exempt 90% | Cap 4,000</text>
+<rect x="273.0" y="132.9" width="40.0" height="212.1" rx="2" fill="#A9BCC2"/>
+<text x="293.0" y="126.9" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#5A686E">2,960</text>
+<rect x="319.0" y="286.5" width="40.0" height="58.5" rx="2" fill="#2A6270"/>
+<text x="339.0" y="280.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2A6270">817</text>
+<text x="316.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E2D33">Excellent</text>
+<text x="316.0" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#6E7C82">Score 750-799 (n=738)</text>
+<text x="316.0" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2A6270">Exempt 80% | Cap 3,000</text>
+<rect x="427.0" y="129.4" width="40.0" height="215.6" rx="2" fill="#A9BCC2"/>
+<text x="447.0" y="123.4" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#5A686E">3,010</text>
+<rect x="473.0" y="240.2" width="40.0" height="104.8" rx="2" fill="#2A6270"/>
+<text x="493.0" y="234.2" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2A6270">1,463</text>
+<text x="470.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E2D33">Good</text>
+<text x="470.0" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#6E7C82">Score 700-749 (n=1311)</text>
+<text x="470.0" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2A6270">Exempt 60% | Cap 2,000</text>
+<rect x="581.0" y="124.7" width="40.0" height="220.3" rx="2" fill="#A9BCC2"/>
+<text x="601.0" y="118.7" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#5A686E">3,076</text>
+<rect x="627.0" y="188.0" width="40.0" height="157.0" rx="2" fill="#2A6270"/>
+<text x="647.0" y="182.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2A6270">2,191</text>
+<text x="624.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E2D33">Standard</text>
+<text x="624.0" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#6E7C82">Score 650-699 (n=1373)</text>
+<text x="624.0" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2A6270">Exempt 40% | Cap 1,000</text>
+<rect x="735.0" y="126.0" width="40.0" height="219.0" rx="2" fill="#A9BCC2"/>
+<text x="755.0" y="120.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#5A686E">3,057</text>
+<rect x="781.0" y="126.0" width="40.0" height="219.0" rx="2" fill="#2A6270"/>
+<text x="801.0" y="120.0" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#2A6270">3,057</text>
+<text x="778.0" y="365" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1E2D33">Restricted</text>
+<text x="778.0" y="381" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#6E7C82">Score 300-649 (n=1226)</text>
+<text x="778.0" y="397" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10.5" fill="#2A6270">Exempt 0% | Cap 0</text>
+</svg>

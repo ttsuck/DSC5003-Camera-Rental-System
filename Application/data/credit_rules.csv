@@ -1,0 +1,6 @@
+﻿rule_id,min_score,max_score,exemption_rate,exemption_cap,rule_name
+CR001,800,850,0.90,4000.00,Elite
+CR002,750,799,0.80,3000.00,Excellent
+CR003,700,749,0.60,2000.00,Good
+CR004,650,699,0.40,1000.00,Standard
+CR005,300,649,0.00,0.00,Restricted

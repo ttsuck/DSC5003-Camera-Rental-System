@@ -1,0 +1,31 @@
+﻿model_id,brand,model_name,category,daily_rate,units_rented,rental_count,total_rental_days,avg_rental_days,gross_rental_revenue
+CM021,DJI,Osmo Pocket 3,Pocket Camera,80,15,332,2531,7.62,202480.0
+CM030,Leica,Summilux-M 50mm,Lens,240,11,245,1845,7.53,442800.0
+CM029,Canon,RF 70-200mm F2.8L,Lens,190,11,243,1876,7.72,356440.0
+CM026,Sony,FE 24-70mm GM II,Lens,170,10,219,1670,7.63,283900.0
+CM002,Canon,EOS R6 Mark II,Mirrorless,180,9,215,1658,7.71,298440.0
+CM028,Sony,FE 70-200mm GM II,Lens,190,8,210,1510,7.19,286900.0
+CM010,Nikon,Z8,Mirrorless,220,9,202,1590,7.87,349800.0
+CM022,DJI,Action 5 Pro,Action Camera,70,8,198,1522,7.69,106540.0
+CM014,Fujifilm,X-T5,APS-C Mirrorless,140,8,189,1537,8.13,215180.0
+CM025,Canon,RF 24-70mm F2.8L,Lens,160,7,174,1288,7.4,206080.0
+CM006,Sony,A7R V,Mirrorless,230,7,173,1297,7.5,298310.0
+CM009,Sony,A6700,APS-C Mirrorless,100,7,171,1306,7.64,130600.0
+CM003,Canon,EOS R8,Mirrorless,120,7,161,1205,7.48,144600.0
+CM023,GoPro,HERO13 Black,Action Camera,65,7,155,1177,7.59,76505.0
+CM005,Sony,A7 IV,Mirrorless,180,7,154,1120,7.27,201600.0
+CM011,Nikon,Z6 III,Mirrorless,170,6,142,1069,7.53,181730.0
+CM012,Nikon,Zf,Retro Mirrorless,150,6,140,1031,7.36,154650.0
+CM024,Insta360,X4,360 Camera,75,6,131,1025,7.82,76875.0
+CM027,Nikon,Z 24-70mm F2.8 S,Lens,160,6,122,940,7.7,150400.0
+CM017,Leica,Q3,Premium Compact,380,5,120,840,7.0,319200.0
+CM001,Canon,EOS R5,Mirrorless,220,5,115,841,7.31,185020.0
+CM019,Panasonic,Lumix S5IIX,Video Mirrorless,180,5,114,840,7.37,151200.0
+CM018,Leica,SL3,Professional Mirrorless,420,5,112,879,7.85,369180.0
+CM020,Panasonic,Lumix GH7,Video Mirrorless,160,5,110,857,7.79,137120.0
+CM013,Nikon,Z9,Professional Mirrorless,350,5,106,817,7.71,285950.0
+CM016,Fujifilm,X100VI,Compact Premium,190,4,94,628,6.68,119320.0
+CM007,Sony,A7S III,Video Mirrorless,220,4,83,649,7.82,142780.0
+CM015,Fujifilm,GFX 100S II,Medium Format,320,3,71,511,7.2,163520.0
+CM008,Sony,A1,Professional Mirrorless,320,3,68,535,7.87,171200.0
+CM004,Canon,EOS R3,Professional Mirrorless,300,1,21,150,7.14,45000.0

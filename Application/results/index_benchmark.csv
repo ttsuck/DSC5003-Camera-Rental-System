@@ -1,0 +1,8 @@
+﻿query_id,query_name,target_index,rows_returned,no_index_median_ms,no_index_mean_ms,no_index_p95_ms,indexed_median_ms,indexed_mean_ms,indexed_p95_ms,speedup_x,plan_without_index,plan_with_index
+Q1,Orders by user & status (M1),idx_orders_user_status,12,0.1501,0.152,0.1613,0.0125,0.0128,0.0155,12.01,SCAN rental_orders,SEARCH rental_orders USING INDEX idx_orders_user_status (user_id=? AND status=?)
+Q2,High credit score accounts (M1),idx_credit_score,221,0.0991,0.0993,0.1026,0.1022,0.1031,0.1092,0.97,SCAN credit_accounts,SEARCH credit_accounts USING INDEX idx_credit_score (credit_score>?)
+Q3,Rental history by camera unit (M1),idx_order_items_asset,42,0.1404,0.1428,0.154,0.0253,0.0259,0.0302,5.55,SCAN rental_order_items,SEARCH rental_order_items USING INDEX idx_order_items_asset (asset_unit_id=?)
+Q4,Order ledger trail sorted by time (M4),idx_ledger_order_created,4,0.2423,0.2472,0.2694,0.0069,0.007,0.0076,35.12,SCAN ledger_entries | USE TEMP B-TREE FOR ORDER BY,SEARCH ledger_entries USING INDEX idx_ledger_order_created (order_id=?)
+Q5,Orders in date window (M4),idx_orders_dates,243,0.3378,0.3418,0.3852,0.2006,0.2055,0.2435,1.68,SCAN rental_orders,SEARCH rental_orders USING INDEX idx_orders_dates (start_at>? AND start_at<?)
+Q6,Maintenance window conflict check (M3),idx_maintenance_asset_time,6,0.0159,0.0161,0.0161,0.0083,0.0087,0.0086,1.92,SCAN maintenance_records,SEARCH maintenance_records USING INDEX idx_maintenance_asset_time (asset_unit_id=? AND start_at<?)
+Q7,Open damage claims filter (M4),idx_claim_status,244,0.1209,0.1256,0.1435,0.1272,0.1291,0.1401,0.95,SCAN damage_claims,SEARCH damage_claims USING INDEX idx_claim_status (status=?)
